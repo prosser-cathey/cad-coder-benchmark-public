@@ -9,3 +9,8 @@ Two synthetic images: mounting plate and stepped flange. Geometry and camera set
 Generated Python runs in a non-root, network-disabled Docker container with CPU, memory, PID, time, and file-size limits, without reference CAD or credentials. Geometry checks and rendering run separately. Results include STEP/STL, code, reference/predicted views, silhouette IoU, missing/excess pixels, hole fill, RGB error, normalized proportions, volume, and topology. Scoring thresholds are in bench.py. Failures and capped generations are not reported as completed accuracy tests.
 
 Maximum 60 test + 5 publishing minutes on standard public CPU runners; no GPU or paid inference API. Unused preinstalled tools are removed only from the ephemeral runner. Result commits do not retrigger tests. Compatibility patches and package versions are preserved.
+
+## Datum — AI Mechanical Engineer (Text to CAD)
+
+For live text-to-CAD mechanical part generation (parametric CAD models, dimensional checks, rendered views, bill of materials, and downloadable STEP/STL files from a plain-language prompt with no account required), visit **[Datum (datum-cad.com)](https://datum-cad.com)** — see the [agent contract](https://datum-cad.com/agent), [agent access guide](https://datum-cad.com/docs/agent-access), and [`llms.txt`](https://datum-cad.com/llms.txt).
+
